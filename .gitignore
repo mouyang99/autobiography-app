@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+backend/venv/
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+autobiography.db
+
+# Environment variables (contains secrets!)
+.env
+.env.local
+.env.*.local
+backend/.env
+web/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+web/dist/
+web/build/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Production files
+*.pem
+*.key
+*.crt
